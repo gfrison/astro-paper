@@ -20,7 +20,7 @@ import {
   inlineTocDeprecation,
   rehypeInlineToc,
 } from "./src/utils/rehypeInlineToc";
-import config from "./astro-paper.config";
+import config from "./gfrison.config";
 
 export default defineConfig({
   site: config.site.url,
